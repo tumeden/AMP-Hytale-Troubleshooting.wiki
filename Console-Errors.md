@@ -12,4 +12,4 @@ You need to reauthenticate your server
 
 - `This task could not be completed:  Running Update Tasks -- State: 3.   /bin/bash failed with exit code 10`
 
-Update the **Instance** for hytale  (do not confuse this as updating the server)
+It's likely that your instance is out of date - Try Updating the **Instance** for hytale  (do not confuse this as updating the server)
