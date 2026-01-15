@@ -1,6 +1,15 @@
 
 
+***
+
 - `error fetching manifest: could not get signed URL for manifest: could not get signed URL: Get "https://account-data.hytale.com/game-assets/version/release.json": context deadline exceeded
 Download failed from the Hytale CDN. This is a fault with the CDN, not AMP. Aborting`
 
 You need to reauthenticate your server
+
+***
+
+
+- `This task could not be completed:  Running Update Tasks -- State: 3.   /bin/bash failed with exit code 10`
+
+Update the **Instance** for hytale  (do not confuse this as updating the server)
