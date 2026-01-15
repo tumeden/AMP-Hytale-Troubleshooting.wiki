@@ -6,4 +6,5 @@ It's likely that your Hytale instance is no longer (or was never set to)  keep y
 This will allow your instance to hold this authentication information between restarts and updates.
 
 
-Note: That there _are_ some rare ocassions that this stop working inbetween updates in the future.  You may need to simply reapply these steps again.
+Note: That there _are_ some rare ocassions that this may stop working inbetween updates in the future.  
+You may need to simply reapply these steps again.
