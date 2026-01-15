@@ -1,7 +1,7 @@
 Troubleshooting tips for Hytale on AMP Cubecoders.
 
 
-Common Problems
+Common Problems and Questions
 
 - [[I cant see Hytale as an instance]]
 - [[Stuck on waiting for user input]]
