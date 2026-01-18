@@ -1,12 +1,17 @@
 ### When troubleshooting or updating:
 > Keep in mind that AMP has three separate components which are worth noting, all of which may need attention
 
+***
+
 ### AMP's version:
  This is the core AMP control panel software itself. Keeping this up to date is important because updates can include bug fixes, security patches, performance improvements, and changes to the web interface or backend that affect all servers running under AMP. The web interface, and each instance you create has its own AMP version - It's important to note that for full compatbility that these should be matching.
+>  You can click the **Supports and Updates** section under the main menu to verify your version numbers.
+
 
 ### Instance version:
 
 This refers to the AMP Hytale instance configuration/module that defines how AMP manages and interacts with a Hytale server. Updates to this can change startup parameters, update handling, console behavior, mod handling, or fix issues specific to running Hytale within AMP.
+
 
 ### Hytale servers version:
 
@@ -37,5 +42,11 @@ While on the overview page of your instaces:
 
 ### Updating AMPs version
 - Follow the [Offical Doccumentation](https://discourse.cubecoders.com/t/how-to-update-amp-to-the-latest-version/2297) for your platform.
+
+
+***
+
+### Q: I still cant see hytale as an instance after updating, What do i do?
+Check out the: [[I cant see Hytale as an instance]] page for instructions.
 
 
