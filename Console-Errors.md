@@ -8,6 +8,13 @@ Download failed from the Hytale CDN. This is a fault with the CDN, not AMP. Abor
 You need to reauthenticate your server
 
 ***
+- `error fetching server manifest: could not get signed URL for manifest: could not get signed URL: HTTP status: 403 Forbidden
+2026/01/18 18:07:48 error fetching manifest: could not get signed URL for manifest: could not get signed URL: HTTP status: 403 Forbidden
+Download failed from the Hytale CDN. This is a fault with the CDN or the download, not AMP. Aborting`
+
+Either you don't own a copy of Hytale, or something messed up where Hytale thinks you're at your session limit. - If this is the case, the only known workaround is to [Login to the Hytale website](https://accounts.hytale.com/settings), and under settings click **End Sessions** - This will log you out/unauthenticate every server and game client you've logged into/authenticated with and should allow you to then restart your server/re-auth without this error.
+
+***
 
 - `This task could not be completed:  Running Update Tasks -- State: 3. /bin/bash failed with exit code 1`  
 
