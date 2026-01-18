@@ -18,7 +18,7 @@ Either you don't own a copy of Hytale, or something messed up where Hytale think
 
 - `This task could not be completed:  Running Update Tasks -- State: 3. /bin/bash failed with exit code 1`  
 
-The Hytale CDN is down, or your connection to it is being blocked.
+The Hytale CDN is down, or your connection to it is being blocked.   (Make sure you're not running a DNS adblocker which is blocking the connection here, ex; Pihole/Adguard Home)
 
 
 ***
