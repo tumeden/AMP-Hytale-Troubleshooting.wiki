@@ -7,4 +7,4 @@ If you're trying to install a new server instance of Hytale, and it is not appea
 
 After doing these steps,  You can navigate back to Create an Instance, and it should now appear in the list as an available option.
 
-Note: you may need to refresh your browser to see these changes. (f5)
+Note: you may need to refresh your browser to see these changes. ( CTRL F5 to force reloading web cache )
