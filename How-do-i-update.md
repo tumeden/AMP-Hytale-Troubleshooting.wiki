@@ -10,7 +10,7 @@
 
 ### Instance version:
 
-This refers to the AMP Hytale instance configuration/module that defines how AMP manages and interacts with a Hytale server. Updates to this can change startup parameters, update handling, console behavior, mod handling, or fix issues specific to running Hytale within AMP.
+This refers to the AMP Hytale instance configuration/module that defines how AMP manages and interacts with a Hytale server. Updates to this can change startup parameters, update handling, console behavior, add server configurations via web UI, or fix issues specific to running Hytale within AMP.
 
 
 ### Hytale servers version:
