@@ -9,6 +9,13 @@ You need to reauthenticate your server
 
 ***
 
+- `This task could not be completed:  Running Update Tasks -- State: 3. /bin/bash failed with exit code 1`  
+
+The Hytale CDN is down, or your connection to it is being blocked.
+
+
+***
+
 
 - `This task could not be completed:  Running Update Tasks -- State: 3.   /bin/bash failed with exit code 10`
 
