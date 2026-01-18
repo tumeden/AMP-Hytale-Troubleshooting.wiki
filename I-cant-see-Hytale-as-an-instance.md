@@ -10,4 +10,4 @@ After doing these steps,  You can navigate back to Create an Instance, and it sh
 Note: you may need to refresh your browser to see these changes. ( CTRL F5 to force reloading web cache )
 
 > If you are _still_ not seeing Hytale after doing so, you can check your **Deployment Log** under the main menu of your AMP for more information on why.  
-Aditionally its worth noting to check your [AMP Version](https://github.com/tumeden/AMP-Hytale-Troubleshooting/wiki/How-do-i-update#amps-version) and ensure you're on the latest version. 
+Additionally its worth noting to check your [AMP Version](https://github.com/tumeden/AMP-Hytale-Troubleshooting/wiki/How-do-i-update#amps-version) and ensure you're on the latest version. 
