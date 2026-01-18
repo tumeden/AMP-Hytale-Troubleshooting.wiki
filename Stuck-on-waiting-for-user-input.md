@@ -6,6 +6,7 @@
 2. Navigate to the **Console** on the left hand menu
 3. Read the console,  and copy the URL with the encluded authentication token
 4. Paste this URL in your browser, and authenticate with Hytale.
+
 (the most recent instance version on AMP now has a pop up dialog for steps 3 and 4)
 
 After this is complete, the download process should continue.
