@@ -1,5 +1,5 @@
 ### When troubleshooting or updating:
-> Keep in mind that AMP has three separate components which are worth nothing, all of which may need attention
+> Keep in mind that AMP has three separate components which are worth noting, all of which may need attention
 
 ### AMP's version:
  This is the core AMP control panel software itself. Keeping this up to date is important because updates can include bug fixes, security patches, performance improvements, and changes to the web interface or backend that affect all servers running under AMP. The web interface, and each instance you create has its own AMP version - It's important to note that for full compatbility that these should be matching.
