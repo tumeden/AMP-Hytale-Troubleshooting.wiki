@@ -40,7 +40,7 @@ While on the overview page of your instaces:
 ***
 
 
-### Updating AMPs version
+### How to Update AMPs version
 - Follow the [Offical Doccumentation](https://discourse.cubecoders.com/t/how-to-update-amp-to-the-latest-version/2297) for your platform.
 
 
