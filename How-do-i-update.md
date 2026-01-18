@@ -1,7 +1,20 @@
-## When it comes to AMP there are several different moving parts that all can require updates.
+### When troubleshooting or updating:
+> Keep in mind that AMP has three separate components which are worth nothing, all of which may need attention
+
+### AMP's version:
+ This is the core AMP control panel software itself. Keeping this up to date is important because updates can include bug fixes, security patches, performance improvements, and changes to the web interface or backend that affect all servers running under AMP. The web interface, and each instance you create has its own AMP version - It's important to note that for full compatbility that these should be matching.
+
+### Instance version:
+
+This refers to the AMP Hytale instance configuration/module that defines how AMP manages and interacts with a Hytale server. Updates to this can change startup parameters, update handling, console behavior, mod handling, or fix issues specific to running Hytale within AMP.
+
+### Hytale servers version:
+
+This is the actual version of the Hytale server software running inside your instance. Updating this gives you the latest game server build, which may include new features, bug fixes, performance improvements, or compatibility changes from Hytale itself.
 
 
 
+***
 
 ### How to Update Hytale Server
 While on the overview page of your instances:
@@ -24,6 +37,5 @@ While on the overview page of your instaces:
 
 ### Updating AMPs version
 - Follow the [Offical Doccumentation](https://discourse.cubecoders.com/t/how-to-update-amp-to-the-latest-version/2297) for your platform.
-
 
 
