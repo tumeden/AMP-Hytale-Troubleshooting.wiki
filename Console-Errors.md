@@ -38,3 +38,8 @@ It's likely that you're on an older version of AMP and need to [update](https://
 
 ***
 ![alt](https://i.imgur.com/qYKZmvy.png)
+
+
+
+> Note: that these are not all guaranteed to be fixes,  These were observations made by myself while troubleshooting other AMP users.  
+This is not official documentation. 
