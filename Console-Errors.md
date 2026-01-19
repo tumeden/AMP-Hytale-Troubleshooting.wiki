@@ -28,6 +28,7 @@ Download failed from the Hytale CDN. This is a fault with the CDN or the downloa
 
 If you have the above error you need to delete the .hytale-downloader-credentials.json
 - Located in Main Menu -> File Manager -> Hytale01 (or whichever name) -> hytale folder -> .hytale-downloader-credentials.json
+After deleting this file, you should be able to restart your server and it will ask you to reauthenticate during the update process.
 
 ***
 
