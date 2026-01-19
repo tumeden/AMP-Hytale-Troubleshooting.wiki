@@ -20,6 +20,14 @@ Either you don't own a copy of Hytale, or something messed up where Hytale think
 
 The Hytale CDN is down, or your connection to it is being blocked.   (Make sure you're not running a DNS adblocker which is blocking the connection here, ex; Pihole/Adguard Home)
 
+***
+- `This task could not be completed:  Running Update Tasks -- State: 3. /bin/bash failed with exit code 1`  
+If exit code 1 with this error:
+> error fetching manifest: could not get signed URL for manifest: could not get signed URL: Get "https://account-data.hytale.com/game-assets/version/release.json": oauth2: "invalid_grant" "The provided authorization grant (e.g., authorization code, resource owner credentials) or refresh token is invalid, expired, revoked, does not match the redirection URI used in the authorization request, or was issued to another client. The refresh token is malformed or not valid."
+Download failed from the Hytale CDN. This is a fault with the CDN or the download, not AMP. Aborting
+
+If you have the above error you need to delete the .hytale-downloader-credentials.json
+- Located in Main Menu -> File Manager -> Hytale01 (or whichever name) -> hytale folder -> .hytale-downloader-credentials.json
 
 ***
 
